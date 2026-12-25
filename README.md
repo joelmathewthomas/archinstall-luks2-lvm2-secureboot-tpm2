@@ -721,5 +721,7 @@ This guide was written by [Joel Mathew Thomas](https://github.com/joelmathewthom
 
 For more detailed information, please refer to the [Arch Wiki on Encrypting an Entire System](https://wiki.archlinux.org/title/dm-crypt/Encrypting_an_entire_system).
 
+Before relying on TPM auto-unlock, keep an offline copy of the LUKS2 header: if the header gets damaged, neither the TPM token nor the recovery key can open the volume. See [LUKS2 header backup and restore with cryptsetup](https://secure-os.org/articles/luks-encryption/#critical-header-backup-and-restore).
+
 Thank You.
 
